@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" type="text/css" href="style.css">
+		<title>Книжковий рай</title>
+	</head>
+	<body>
+		<main class="section-main">
+			<img class="section-main-logo" src="img\logo book.jpg" alt="логотип">
+			<h1 class="section-main-title">Книжковий рай</h1>
+			<h2 class="section-main-subtitle">Твій помічник у книжковому світі</h2>
+			<button class="section-main-button" type="button">Дізнатися більше</button>
+		</main>
+		<section class="second-section">
+			<img class="second-section-img" src="img\book.jpg" alt="книги">
+			<div class="second-section-info">
+				<h3 class="section-subtitle">
+					Просимо вас до книжкового раю
+				</h3>
+				<h3 class="section-title">
+					Про нашу бібліотеку
+				</h3>
+				<p class="second-section-text">
+					Ласкаво просимо до нашої бібліотеки, де ви знайдете дуже багато цікавих книг. Насолоджуйтесь читанням наших книжок!
+				</p>
+				<p class="second-section-name">
+					<span class="second-section-name2">Трохименко Роман</span> -засновник Книжкового раю
+				</p>
+			</div>
+			
+		</section>
+		<section class="third-section">
+			<h3 class="section-subtitle">
+				НАЙВІДОМІШІ КНИГИ 
+			</h3>
+			<div class="third-section-title">
+				Наша колекція
+			</div>
+			<div class="third-section-books">
+				<div class="third-section-book">
+					<img src="img\boook.webp" alt="книга1" class="book-img">
+					<h4 class="book-title">
+						Гаррі Поттер і філософський камінь
+					</h4>
+					<p class="book-author">
+						Джоан Роулінг
+					</p>
+					<p class="book-price">
+						200 грн
+					</p>
+				</div>
+			</div>
+			<div class="third-section-book">
+					<img src="img\book2.jpg" alt="книга2" class="book-img">
+					<h4 class="book-title">
+						Колючий живопліт
+					</h4>
+					<p class="book-author">
+						Т. Кінгфішер
+					</p>
+					<p class="book-price">
+						300 грн
+					</p>
+				</div>
+			</div>
+			<div class="third-section-book">
+					<img src="img\book3.jpg" alt="книга3" class="book-img">
+					<h4 class="book-title">
+						Послухач
+					</h4>
+					<p class="book-author">
+						Петра Стеглікова
+					</p>
+					<p class="book-price">
+						470 грн
+					</p>
+				</div>
+			</div>
+		</section>
+		<footer class="footer">
+			<h3 class="section-title footer-title">
+				Приєднуйтесь до нашого раю
+			</h3>
+			<p class="footer-text"> 
+				<span class="fotter-text-main">Наши соц-мережі</span>
+				<br>Для запитів, будь ласка, зв'яжітесь з нами по номеру телефону (+380)978 275 405.
+			</p>
+			<form action="#" class="footer-form">
+				<p class="form-title">Ім'я</p>Трохименко Роман
+				<input type="text" id="name" class="form-input">
+				<p class="form-title">Електронна пошта</p>
+				<input type="email" id="email" class="form-input">
+				<p class="form-title">Телефон</p>(+380)978 275 405
+				<input type="tel" id="phone" class="form-input">
+				<button class="footer-button">Підписатися</button>
+			</form>
+
+		</footer>
+
+	</body>
+
+</html>
